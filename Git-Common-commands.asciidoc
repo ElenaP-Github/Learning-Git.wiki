@@ -1,4 +1,4 @@
-**Git -- version **( dobles -- continua con una palabra)
+Git -- version ( dobles -- continua con una palabra)
 Git -v              ( una - lleva la letra inicial)
 Git help (te enseña comandps comunes)
 Git help commit (te abre abre una pagina en el buscador donde te explica como funciona el commit [git-commit(1)](file:///C:/Program%20Files/Git/mingw64/share/doc/git-doc/git-commit.html))
